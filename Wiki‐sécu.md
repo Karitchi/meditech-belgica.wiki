@@ -111,13 +111,24 @@ The core layer is where our medical center's network begins. Using a single pfSe
 Our pfSense connects to three key elements. First, there's our bastion host - a dedicated management computer on the 10.99.0.0/24 network. This host is essential for securely configuring pfSense through its web interface:
 
 ```
-# Management Access Configuration via Web Interface
-Interface: Management (em3)
-Network: 10.99.0.0/24
+# Management Access Configuration via Bastion
 
-Rule Set:
-- Allow HTTPS access from bastion (10.99.0.10)
-- Log and deny all other management attempts
+## VLAN Management Overview
+
+First the **VLAN 99** is designated for secure management operations and is strictly reserved for the **bastion host**. This VLAN operates within the **10.99.0.0/24** subnet, providing controlled access to pfSense's management interface and network devices.
+
+### Rule Set
+- **Allow HTTPS access** from the bastion (`10.99.0.10`) to pfSense.
+- **Log and deny** all unauthorized management attempts.
+- **SSH access** restricted exclusively to VLAN 99.
+- Implement **AFK timeout** for idle sessions.
+- Enforce **strong passwords** for line VTY access.
+- Restrict **VLAN trunk accessibility** to authorized ports.
+- port Port Security restriction
+- Defense Against Common Attacks such as :  
+ - dhcp snooping
+ - STP Exploits
+
 ```
 
 Second, we connect the appointment system in our DMZ (10.50.0.0/24). This public-facing service needs careful security rules:
