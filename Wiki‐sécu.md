@@ -1,28 +1,5 @@
 # meditech-belgica
 
----
-
-## Table of Contents
-
-1. [Introduction](#introduction)
-2. [Specification] (#Spécification)
-   2.1. [Project Objectives](###Project Objectives)
-   2.2. [Functional Requirements](###Functional Requirements)
-   2.3. [Technical constraints](###Technical constraints)
-   2.4. [Deliverables](###Deliverables)
-   2.5. [MVP (Minimum Viable Product)](###MVP "Minimum Viable Product")
-3. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)
-   - Network Devices
-   - Services Devices
-   - End Devices
-4. [Network Plan](#network-plan)
-   - VLANs and Subnets
-5. [Configuration and Security Measures](#configuration-and-security-measures)
-6. [Implementation](#implementation)
-7. [Conclusion](#conclusion)
-
----
-
 ## Introduction
 
 This project, developed as part of the **Sécurité des Réseaux** course, focuses on designing and implementing a secure and efficient network infrastructure for **MediTech Belgica**, a healthcare organization. MediTech Belgica offers various services such as personalized medical consultations, secure sharing of medical records, and WiFi access for patients. The goal is to build a network that ensures performance, scalability, and, most importantly, security.
