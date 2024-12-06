@@ -402,37 +402,37 @@ We learned that building a secure medical network isn't just about following a r
 
 Nicolas Biermez:
 
-    Global network architecture design
-    Configuration of the remote GNS3 server for project implementation
-    Configuration of client machines for the various users of the infrastructure
-    Main configuration of pfSense
-    Configuration of the external web server
-    Creation of the project-related wiki
-    Bug fixing
+ - Global network architecture design
+ - Configuration of the remote GNS3 server for project implementation
+ - Configuration of client machines for the various users of the infrastructure
+ - Main configuration of pfSense
+ - Configuration of the external web server
+ - Creation of the project-related wiki
+ - Bug fixing
 
 Alexis Jacobs:
 
-    Global network architecture design
-    Secondary configuration of pfSense
-    Main configuration of Cisco hardware and its security
-    Secondary configuration of Active Directory
-    Main configuration of Windows server services
-    Creation of the project-related wiki
-    Bug fixing
+ - Global network architecture design
+ - Secondary configuration of pfSense
+ - Main configuration of Cisco hardware and its security
+ - Secondary configuration of Active Directory
+ - Main configuration of Windows server services
+ - Creation of the project-related wiki
+ - Bug fixing
 
 Louis Abrahame:
 
-    Global network architecture design
-    Bug fixing
-    Creation of the project-related wiki
-    Secondary configuration of Cisco hardware
+ - Global network architecture design
+ - Bug fixing
+ - Creation of the project-related wiki
+ - Secondary configuration of Cisco hardware
 
 Noel Yando Fotso Junior:
 
-    Global network architecture design
-    Bug fixing
-    Creation of the project-related wiki
-    Secondary configuration of Cisco hardware
-    Main configuration of Windows server services
-    Installation and basic configuration of Windows Server
-    Assistance with setting up the GNS3 working environment
+ - Global network architecture design
+ - Bug fixing
+ - Creation of the project-related wiki
+ - Secondary configuration of Cisco hardware
+ - Main configuration of Windows server services
+ - Installation and basic configuration of Windows Server
+ - Assistance with setting up the GNS3 working environment
