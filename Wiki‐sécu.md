@@ -35,93 +35,52 @@ The primary objective is to implement a secure and efficient IT infrastructure t
 
 Beyond security, the infrastructure must be reliable and scalable to support daily medical operations. Using GNS3 simulation, we will demonstrate how proper network segmentation, access controls, and security protocols can protect sensitive medical information while maintaining system performance and accessibility.
 
-### Functional Requirements
-
-#### Network Infrastructure and Security
-
-Active Directory setup for authentication, DNS, and DHCP services
-Secure network segmentation (VLAN) for medical staff and patients
-Firewall configuration and access control lists
-VPN setup for remote access
-
-#### Essential Services
-
-Static website hosting
-WiFi network with separate access for staff and patients
-File sharing system for medical records
-Office 365 email service integration
-
-#### Technical constraints
-
-Use of a simulator (GNS3 or equivalent)
-Justified choice of operating systems
-Complete documentation of configurations
-Integration of security concepts learned in class
-
-### Deliverables
-
-- GNS3 network simulation
-- Technical report including:
-  - Configuration files and documentation
-  - Logical topology with security mechanisms
-  - Team member contributions
-- Visual presentation support
-
-### MVP (Minimum Viable Product)
-
-The initial prototype will demonstrate:
-
-- Basic network topology
-- Core Active Directory configuration
-- Minimal static website
-- Essential security mechanisms (firewalls, VLANs)
-
 ## Device Plan
 
 ### Network Devices
 
-| **Role**                  | **Device/Server**                                | **Purpose**                                                                                                          |
-| ------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
-| **Core Router (pfSense)** | pfSense or similar (handles routing/firewall)    | Manages routing, security, and traffic flow between internal, external, and DMZ networks.                            |
-| **Layer 3 Switches**      | Managed Layer 3 Switches (Routing between VLANs) | Performs inter-VLAN routing and network segmentation, ensuring communication between departments or network zones.   |
-| **Layer 2 Switches**      | Managed Layer 2 Switches                         | Connects end devices (computers, printers, etc.) within each department and supports VLANs for network segmentation. |
-| **WiFi Access Points**    | Wireless Access Points                           | Provides wireless network access for internal employees and guest users (patients), with segmentation as needed.     |
+| **Role**                  | **Device/Server**                                |
+| ------------------------- | ------------------------------------------------ |
+| **Core Router (pfSense)** | pfSense or similar (handles routing/firewall)    |
+| **Layer 3 Switches**      | Managed Layer 3 Switches (Routing between VLANs) |
+| **Layer 2 Switches**      | Managed Layer 2 Switches                         |
+| **WiFi Access Points**    | Wireless Access Points                           |
 
 ### Services Devices
 
-| **Role**                        | **Device/Server**                             | **Purpose**                                                                                                    |
-| ------------------------------- | --------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Active Directory**            | Windows Server (with AD DS)                   | Centralized authentication, user management, group policies, and DNS/DHCP services for internal users.         |
-| **Intranet Server**             | Linux Server                                  | Hosts internal services (e.g., file sharing, internal web apps, collaboration tools) for staff use.            |
-| **Medical Records Server**      | Windows/Linux Server (PACS system)            | Secure storage and sharing of medical records between doctors while ensuring patient confidentiality.          |
-| **Extranet Server (Web)**       | Web Server (Apache)                           | Public-facing website for appointment booking, patient interaction, and access to MediTech Belgica’s services. |
-| **Backup Server**               | Dedicated Backup Server                       | Manages regular backup of critical data (medical records, user data, server configurations).                   |
-| **Cloud Services (Office 365)** | Microsoft Cloud (External email/Office Suite) | Manages external email, calendar, and document collaboration tools for the organization.                       |
+| **Role**                        | **Device/Server**                             |
+| ------------------------------- | --------------------------------------------- |
+| **Active Directory**            | Windows Server (with AD DS)                   |
+| **Intranet Server**             | Linux Server                                  |
+| **Medical Records Server**      | Windows/Linux Server (PACS system)            |
+| **Extranet Server (Web)**       | Web Server (Apache)                           |
+| **Backup Server**               | Dedicated Backup Server                       |
+| **Cloud Services (Office 365)** | Microsoft Cloud (External email/Office Suite) |
 
 ### End Devices
 
-| **Role**                         | **Device**                          | **Purpose**                                                                                                            |
-| -------------------------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **Doctors' Workstations**        | Desktop PCs or Laptops (Windows)    | Access medical records, internal services, email, and manage patient consultations.                                    |
-| **Secretaries' Workstations**    | Desktop PCs or Laptops (Windows)    | Manage patient appointments, scheduling, billing, and perform administrative tasks.                                    |
-| **Medical Devices**              | Network-connected Medical Equipment | Devices used for patient diagnosis and treatment that require network access for data sharing (e.g., imaging systems). |
-| **WiFi-enabled Patient Devices** | Smartphones/Tablets (iOS/Android)   | Patients can access the secure guest WiFi to browse the internet and access MediTech Belgica’s services.               |
-| **Administrator Workstations**   | Desktop PCs or Laptops (Windows)    | IT staff or system administrators use these for managing servers, network devices, and infrastructure.                 |
-| **Bastion Host Access (Admin)**  | Admin PC or Terminal (Windows)      | Provides secure access for IT administrators to manage infrastructure and perform troubleshooting tasks.               |
+| **Role**                         | **Device**                          |
+| -------------------------------- | ----------------------------------- |
+| **Doctors' Workstations**        | Desktop PCs or Laptops (Windows)    |
+| **Secretaries' Workstations**    | Desktop PCs or Laptops (Windows)    |
+| **Medical Devices**              | Network-connected Medical Equipment |
+| **WiFi-enabled Patient Devices** | Smartphones/Tablets (iOS/Android)   |
+| **Administrator Workstations**   | Desktop PCs or Laptops (Windows)    |
+| **Bastion Host Access (Admin)**  | Admin PC or Terminal (Windows)      |
 
 ---
 
 ### Proposed Architecture and Network Infrastructure
 
-| VLAN ID | Name       | Devices/Servers                               | Purpose                        | Subnet    | CIDR/Mask       | Security Focus                        |
-| ------- | ---------- | --------------------------------------------- | ------------------------------ | --------- | --------------- | ------------------------------------- |
-| 10      | doctor     | Doctors' Workstations, Medical Records Server | Secure medical data access     | 10.10.0.0 | 255.255.255.0   | Data confidentiality, access control  |
-| 20      | secretary  | Workstations, AD, Backup Server               | Patient management, scheduling | 10.20.0.0 | 255.255.255.0   | Identity management, data backup      |
-| 30      | guest      | WiFi Access Points                            | Patient internet access        | 10.30.0.0 | 255.255.255.0   | Network isolation, bandwidth control  |
-| 40      | server     | Intranet, Records, Backup Servers             | Internal services              | 10.40.0.0 | 255.255.255.0   | Service availability, data integrity  |
-| 50      | dmz        | Web Server                                    | Public website hosting         | 10.50.0.0 | 255.255.255.0   | Perimeter security, access limitation |
-| 60      | core       | L3 Switches, pfSense LAN                      | Network infrastructure         | 10.60.0.0 | 255.255.255.252 | Infrastructure security, routing      |
-| 99      | management | pfSense, Switches, Admin Host                 | Network administration         | 10.99.0.0 | 255.255.255.0   | Privileged access, monitoring         |
+| VLAN ID | Name       | Devices/Servers                               | Purpose                        | Subnet    | CIDR/Mask       |
+| ------- | ---------- | --------------------------------------------- | ------------------------------ | --------- | --------------- |
+| 10      | doctor     | Doctors' Workstations, Medical Records Server | Secure medical data access     | 10.10.0.0 | 255.255.255.0   |
+| 20      | secretary  | Workstations, AD, Backup Server               | Patient management, scheduling | 10.20.0.0 | 255.255.255.0   |
+| 30      | guest      | WiFi Access Points                            | Patient internet access        | 10.30.0.0 | 255.255.255.0   |
+| 40      | server     | Intranet, Records, Backup Servers             | Internal services              | 10.40.0.0 | 255.255.255.0   |
+| 50      | dmz        | Web Server                                    | Public website hosting         | 10.50.0.0 | 255.255.255.0   |
+| 60      | core       | L3 Switches, pfSense LAN                      | Network infrastructure         | 10.60.0.0 | 255.255.255.252 |
+| 99      | management | pfSense, Switches, Admin Host                 | Network administration         | 10.99.0.0 | 255.255.255.0   |
 
 #### Design Principles
 
