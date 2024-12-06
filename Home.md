@@ -77,7 +77,10 @@ The initial prototype will demonstrate:
 ## Architecture and Network Infrastructure
 ### topology
 
-![topology](https://github.com/user-attachments/assets/0405b1a5-9546-4793-bd34-a9ecaf0d47b1)
+Shemas :
+
+![image](https://github.com/user-attachments/assets/e321601d-10ce-4728-afc5-15caa954d46d)
+
 
 
 ### Network Devices
