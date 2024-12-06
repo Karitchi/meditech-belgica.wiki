@@ -155,7 +155,6 @@ Network: 10.30.0.0/24
 Control Rules:
 - Enable internet access for patients
 - Block access to all medical systems
-- Set 20Mbps bandwidth limit
 - Enable guest portal authentication
 ```
 
