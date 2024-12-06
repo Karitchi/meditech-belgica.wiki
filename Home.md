@@ -16,7 +16,7 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
    - Network Devices
    - Services Devices
    - End Devices
-4. [Network Plan](#proposed_architecture_and_network_infrastructure)
+4. [Network Plan](#proposed_architecture_and_network infrastructure)
    - VLANs and Subnets
 5. [Configuration and Security Measures](#configuration-and-security-measures)
 6. [Implementation](#implementation)
