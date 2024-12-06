@@ -12,11 +12,11 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
 
 1. [Introduction](#introduction)
 2. [Specification] (#Spécification)
-   2.1. [Project Objectives](###Project Objectives)
-   2.2. [Functional Requirements](###Functional Requirements)
-   2.3. [Technical constraints](###Technical constraints)
-   2.4. [Deliverables](###Deliverables)
-   2.5. [MVP (Minimum Viable Product)](###MVP (Minimum Viable Product))
+*    2.1. [Project Objectives](###Project Objectives)
+*    2.2. [Functional Requirements](###Functional Requirements)
+*    2.3. [Technical constraints](###Technical constraints)
+*    2.4. [Deliverables](###Deliverables)
+*    2.5. [MVP (Minimum Viable Product)](###MVP (Minimum Viable Product))
 2. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)
    - Network Devices
    - Services Devices
