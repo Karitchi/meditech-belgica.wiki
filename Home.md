@@ -11,7 +11,7 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [Specifications] (##Specifications)
+2. [Specifications] (##specifications)
 - 2.1. [Project Objectives](###Project Objectives)
 - 2.2. [Functional Requirements](####Functional Requirements)
 - 2.3. [Technical constraints](####Technical constraints)
