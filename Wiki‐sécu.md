@@ -323,14 +323,6 @@ These access switches focus purely on internal medical operations. By keeping pa
 
 This design ensures that sensitive internal medical systems stay completely separate from patient-accessible networks, much like how a hospital keeps treatment areas separate from public waiting rooms.
 
-## Implementation
-
-This section will explain how the infrastructure is implemented, detailing the following:
-
-- **Software Used**: Description of the tools and simulators used to create the network.
-- **Virtualization**: The setup of virtual machines and the environment used for testing and implementation (e.g., GNS3 or Proxmox).
-- **Challenges and Solutions**: A brief overview of any challenges faced during the implementation and how they were resolved.
-
 ---
 
 ## Conclusion
