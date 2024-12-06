@@ -17,15 +17,15 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
 *    2.3. [Technical constraints](###Technical constraints)
 *    2.4. [Deliverables](###Deliverables)
 *    2.5. [MVP (Minimum Viable Product)](###MVP (Minimum Viable Product))
-2. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)
+3. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)
    - Network Devices
    - Services Devices
    - End Devices
-3. [Network Plan](#network-plan)
+4. [Network Plan](#network-plan)
    - VLANs and Subnets
-4. [Configuration and Security Measures](#configuration-and-security-measures)
-5. [Implementation](#implementation)
-6. [Conclusion](#conclusion)
+5. [Configuration and Security Measures](#configuration-and-security-measures)
+6. [Implementation](#implementation)
+7. [Conclusion](#conclusion)
 
 ---
 
