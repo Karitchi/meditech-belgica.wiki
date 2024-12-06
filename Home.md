@@ -406,7 +406,6 @@ We learned that building a secure medical network isn't just about following a r
   - configuration des machines clientes pour les différents utilisateurs de l'infrastructure
   - configuration de pfsense apport principale 
   - configuration du serveur web externe
-  - Création du wiki liée au projet 
   - corrections de bugs
 
 - Alexis Jacobs:
