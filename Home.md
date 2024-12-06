@@ -12,11 +12,11 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
 
 1. [Introduction](#introduction)
 2. [Specifications](#Specifications)
-3. [Architecture and Network Infrastructure](#device_plan)
+3. [Architecture and Network Infrastructure](###Architecture and Network Infrastructure)
    - Network Devices
    - Services Devices
    - End Devices
-4. [Network Plan](#network-plan)
+4. [Network Plan](##Architecture and Network Infrastructure
    - VLANs and Subnets
 5. [Configuration and Security Measures](#configuration-and-security-measures)
 6. [Implementation](#implementation)
@@ -74,7 +74,7 @@ The initial prototype will demonstrate:
 
 
 
-## Device Plan
+## Architecture and Network Infrastructure
 
 ### Network Devices
 
