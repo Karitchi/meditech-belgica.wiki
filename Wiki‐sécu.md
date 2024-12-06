@@ -318,7 +318,7 @@ interface range GigabitEthernet0/23-24
  spanning-tree guard root
 ```
 
-These access switches focus purely on internal medical operations. By keeping patient WiFi separate on pfSense and the medical records system in a secure VLAN, we create clear security boundaries. Medical staff can efficiently access patient records while external patient access remains isolated through pfSense's DMZ and separate WiFi network.
+These access switches focus purely on internal medical operations. By keeping patient WiFi separate on pfSense and the medical records system in a secure VLAN, we create clear security boundaries. Medical staff can efficiently access patient records, while external patient access remains isolated through pfSense's DMZ and separate WiFi network. We ensure that our architecture remains viable through multiple layers of security (on each switch using access lists, pfSense, trunk limitation, MAC limitation, etc.). The performance is relegated to our L3 core distribution to free pfSense from such tasks, and we also provide multiple redundancies physically speaking.
 
 This design ensures that sensitive internal medical systems stay completely separate from patient-accessible networks, much like how a hospital keeps treatment areas separate from public waiting rooms.
 
