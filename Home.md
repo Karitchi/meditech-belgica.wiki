@@ -10,22 +10,22 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
+_1. [Introduction](#introduction)_
 2. [Specification] (#Spécification)
-   2.1. [Project Objectives](###Project Objectives)
-   2.2. [Functional Requirements](###Functional Requirements)
-   2.3. [Technical constraints](###Technical constraints)
-   2.4. [Deliverables](###Deliverables)
-   2.5. [MVP (Minimum Viable Product)](###MVP (Minimum Viable Product))
-2. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)
+   __2.1. [Project Objectives](###Project Objectives)__
+   __2.2. [Functional Requirements](###Functional Requirements)__
+   __2.3. [Technical constraints](###Technical constraints)__
+   __2.4. [Deliverables](###Deliverables)__
+   __2.5. [MVP (Minimum Viable Product)](###MVP (Minimum Viable Product))__
+_2. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)_
    - Network Devices
    - Services Devices
    - End Devices
-3. [Network Plan](#network-plan)
+_3. [Network Plan](#network-plan)_
    - VLANs and Subnets
-4. [Configuration and Security Measures](#configuration-and-security-measures)
-5. [Implementation](#implementation)
-6. [Conclusion](#conclusion)
+_4. [Configuration and Security Measures](#configuration-and-security-measures)_
+_5. [Implementation](#implementation)_
+_6. [Conclusion](#conclusion)_
 
 ---
 
