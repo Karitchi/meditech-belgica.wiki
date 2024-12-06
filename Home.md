@@ -77,9 +77,7 @@ The initial prototype will demonstrate:
 ## Architecture and Network Infrastructure
 ### topology
 
-Shemas :
-
-![image](https://github.com/user-attachments/assets/e321601d-10ce-4728-afc5-15caa954d46d)
+![image](https://github.com/user-attachments/assets/3c24816e-4b01-4305-b211-717bc97671b8)
 
 
 
