@@ -415,5 +415,9 @@ We learned that building a secure medical network isn't just about following a r
   - configuration Active directory apport secondaire
   - Création du wiki liée au projet 
   - corrections de bugs
-  -
-  
+
+- Noël Junior Yando Fotso:
+  - Désign Globale de l'architecture du réseau
+  - Configuration de Windows serveur (DHCP/DNS/AD)
+  - Participation à la configuration du réseau
+  - Redaction wiki
