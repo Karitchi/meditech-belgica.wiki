@@ -401,8 +401,20 @@ We learned that building a secure medical network isn't just about following a r
 ### réparition des tâches
 
 - Nicolas Biermez:
+  - Désigne Globale de l'architecture du réseau
   - configuration du serveur gns3 distant pour la réalisation du projet
   - configuration des machines clientes pour les différents utilisateurs de l'infrastructure
-  - configuration de pfsense
+  - configuration de pfsense apport principale 
   - configuration du serveur web externe
+  - Création du wiki liée au projet 
+  - corrections de bugs
+
+- Alexis Jacobs:
+  - Désigne Globale de l'architecture du réseau
+  - configuration de pfsense apport secondaire
+  - configurations principale du matérielle cisco et sécurisation de celui-ci
+  - configuration Active directory apport secondaire
+  - Création du wiki liée au projet 
+  - corrections de bugs
+  -
   
