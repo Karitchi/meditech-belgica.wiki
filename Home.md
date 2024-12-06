@@ -420,7 +420,7 @@ Alexis Jacobs:
  - Creation of the project-related wiki
  - Bug fixing
 
-Louis Abrahame:
+Louis Abraham:
 
  - Global network architecture design
  - Bug fixing
