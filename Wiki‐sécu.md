@@ -326,17 +326,11 @@ This design ensures that sensitive internal medical systems stay completely sepa
 
 ## Conclusion
 
-In this section, the project’s outcomes will be summarized, including:
+### réparition des tâches
 
-- The security features implemented to ensure the integrity of the MediTech Belgica network.
-- The roles of each group member in completing the project.
-- Lessons learned and potential improvements for future iterations of the project.
-
-## Learning Objectives
-
-- Network segmentation principles
-- VLAN implementation
-- IP addressing scheme
-- Security zone isolation
-- Access control strategies
-- Infrastructure monitoring
+- Nicolas Biermez:
+  - configuration du serveur gns3 distant pour la réalisation du projet
+  - configuration des machines clientes pour les différents utilisateurs de l'infrastructure
+  - configuration de pfsense
+  - configuration du serveur web externe
+  
