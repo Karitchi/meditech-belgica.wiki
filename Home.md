@@ -12,7 +12,7 @@ By utilizing concepts covered in class and using network simulators like GNS3, t
 
 1. [Introduction](#introduction)
 2. [Specifications](#Specifications)
-3. [Architecture and Network Infrastructure](#Architecture and Network Infrastructure)
+3. [Architecture and Network Infrastructure](#Device Plan)
    - Network Devices
    - Services Devices
    - End Devices
