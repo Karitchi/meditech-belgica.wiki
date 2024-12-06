@@ -400,24 +400,39 @@ We learned that building a secure medical network isn't just about following a r
 
 ### réparition des tâches
 
-- Nicolas Biermez:
-  - Désigne Globale de l'architecture du réseau
-  - configuration du serveur gns3 distant pour la réalisation du projet
-  - configuration des machines clientes pour les différents utilisateurs de l'infrastructure
-  - configuration de pfsense apport principale 
-  - configuration du serveur web externe
-  - corrections de bugs
+Nicolas Biermez:
 
-- Alexis Jacobs:
-  - Désigne Globale de l'architecture du réseau
-  - configuration de pfsense apport secondaire
-  - configurations principale du matérielle cisco et sécurisation de celui-ci
-  - configuration Active directory apport secondaire
-  - Création du wiki liée au projet 
-  - corrections de bugs
+    Global network architecture design
+    Configuration of the remote GNS3 server for project implementation
+    Configuration of client machines for the various users of the infrastructure
+    Main configuration of pfSense
+    Configuration of the external web server
+    Creation of the project-related wiki
+    Bug fixing
 
-- Noël Junior Yando Fotso:
-  - Désign Globale de l'architecture du réseau
-  - Configuration de Windows serveur (DHCP/DNS/AD)
-  - Participation à la configuration du réseau
-  - Redaction wiki
+Alexis Jacobs:
+
+    Global network architecture design
+    Secondary configuration of pfSense
+    Main configuration of Cisco hardware and its security
+    Secondary configuration of Active Directory
+    Main configuration of Windows server services
+    Creation of the project-related wiki
+    Bug fixing
+
+Louis Abrahame:
+
+    Global network architecture design
+    Bug fixing
+    Creation of the project-related wiki
+    Secondary configuration of Cisco hardware
+
+Noel Yando Fotso Junior:
+
+    Global network architecture design
+    Bug fixing
+    Creation of the project-related wiki
+    Secondary configuration of Cisco hardware
+    Main configuration of Windows server services
+    Installation and basic configuration of Windows Server
+    Assistance with setting up the GNS3 working environment
