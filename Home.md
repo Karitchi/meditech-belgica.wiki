@@ -1,5 +1,12 @@
 # Rapport de Projet de Sécurité des Réseaux
 
+## Membres du Groupe
+
+- Nicolas Biermez
+- Alexis Jacobs
+- Louis Abraham
+- Noel Yando Fotso Junior
+
 ## Introduction
 
 Ce rapport présente la simulation d’une infrastructure réseau sécurisée pour la Maison Médicale MediTech Belgica, réalisée sous GNS3. L’objectif principal était de concevoir un réseau offrant un maximum de sécurité tout en répondant aux besoins fonctionnels de l’établissement. Nous détaillons ici la topologie réseau, les services configurés, les mécanismes de sécurité déployés, ainsi que les résultats obtenus.
