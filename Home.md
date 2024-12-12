@@ -109,6 +109,7 @@ Ce rapport présente la simulation d’une infrastructure réseau sécurisée po
 - **switch**:
 
 #### 1. Sécurisation de l'accès SSH
+Notre code complet (switch L2) se trouve ici: [![Voir le code](https://img.shields.io/badge/Voir-le_code-blue)](https://github.com/Karitchi/meditech-belgica/blob/main/switch/l2-1.txt)
 
 - **Version SSH** : Configuration de SSH version 2.
 
@@ -118,7 +119,6 @@ Ce rapport présente la simulation d’une infrastructure réseau sécurisée po
 
 - **Accès exclusif** : Seul SSH est autorisé sur les lignes VTY.
 
-[![Voir le code](https://img.shields.io/badge/Voir-le_code-blue)](https://github.com/Karitchi/meditech-belgica/blob/main/switch/l2-1.txt)
 
 ##### Commandes exemple (de notre configuration)
 
